@@ -135,7 +135,7 @@ def get_registry() -> ToolRegistry:
 
 def get_enabled_categories(enabled_categories_str: str) -> Set[str]:
     """
-    Get the list of enabled tool categories from environment variable.
+    Get the list of enabled tool categories from the environment variable.
 
     If the environment variable is not set, all categories are enabled.
 

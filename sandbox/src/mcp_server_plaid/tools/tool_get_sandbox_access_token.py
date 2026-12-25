@@ -25,7 +25,7 @@ GET_SANDBOX_ACCESS_TOKEN_TOOL = types.Tool(
     access_token and item_id. 
     <important>
     BEFORE you call this tool:
-    - You MUST ask the user if they would like to provide the webhook url to listen to events update.
+    - You MUST ask the user if they would like to provide the webhook URL to listen to event updates.
     - You MUST ask the user if they would like to provide the customized account data to be associated with the access token. 
       If they do, you MUST use the tool `get_mock_data_prompt` to generate the mock data with the format we accept.
     </important>
@@ -48,7 +48,7 @@ GET_SANDBOX_ACCESS_TOKEN_TOOL = types.Tool(
             },
             "customized_account_data": {
                 "type": "string",
-                "description": """The customized test used account data to be associated with the access token. User can 
+                "description": """The customized test user account data to be associated with the access token. Users can 
                 use the tool `get_mock_data_prompt` to generate the mock data with the format we accept. You should always
                 ask the user if they want to use customized account data for the test. If they want to, use this tool to 
                 generate the mock data and pass the generated data to this tool. """,
